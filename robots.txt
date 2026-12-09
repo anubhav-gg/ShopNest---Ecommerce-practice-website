@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://127.0.0.1:5500/sitemap.xml
+Sitemap: https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/sitemap.xml
