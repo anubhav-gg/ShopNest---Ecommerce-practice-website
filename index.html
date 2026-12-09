@@ -1,7 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Tag Manager: replace GTM-XXXXXXX with your real container ID -->
+  <!-- Google Tag Manager -->
   <script>
     (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -13,118 +14,368 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>ShopNest | Shop Electronics, Fashion & Accessories Online</title>
+
   <meta name="description" content="Explore headphones, smart watches, running shoes and backpacks at ShopNest. Discover everyday electronics, fashion and accessories.">
-  <link rel="canonical" href="https://127.0.0.1:5500.com/">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/">
+
+<!-- JSON-LD Structured Data for ShopNest -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/#website",
+      "url": "https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/",
+      "name": "ShopNest",
+      "description": "A demonstration ecommerce website featuring electronics, fashion and everyday accessories.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/#webpage",
+      "url": "https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/",
+      "name": "ShopNest | Shop Electronics, Fashion & Accessories Online",
+      "isPartOf": {
+        "@id": "https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/#website"
+      },
+      "description": "Explore headphones, smart watches, running shoes and backpacks at ShopNest.",
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+
+
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
 
-  <!-- Social sharing metadata. Replace the image with a real ShopNest image when available. -->
+  <!-- Open Graph metadata -->
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anubhav-gg.github.io/ShopNest---Ecommerce-practice-website/">
   <meta property="og:title" content="ShopNest | Shop Electronics, Fashion & Accessories">
   <meta property="og:description" content="Explore electronics, fashion and everyday accessories at ShopNest.">
   <meta property="og:image" content="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1200">
+
+  <!-- Twitter metadata -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="ShopNest | Online Shopping">
   <meta name="twitter:description" content="Explore electronics, fashion and accessories at ShopNest.">
 
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <!-- Google Tag Manager (noscript): use the same real container ID as above -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FG8Z84K"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Google Tag Manager noscript -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FG8Z84K"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager noscript -->
 
   <a class="skip-link" href="#main-content">Skip to main content</a>
-  <div class="announcement-bar">Thoughtful finds for everyday living</div>
 
+  <div class="announcement-bar">
+    Thoughtful finds for everyday living
+  </div>
+
+  <!-- HEADER -->
   <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
-      <a class="logo" href="#home" aria-label="ShopNest home">ShopNest<span>.</span></a>
-      <button class="mobile-menu-button" id="mobile-menu-button" type="button"
-        aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+
+      <a class="logo" href="#home" aria-label="ShopNest home">
+        ShopNest<span>.</span>
+      </a>
+
+      <button class="mobile-menu-button" id="mobile-menu-button"
+        type="button" aria-expanded="false"
+        aria-controls="primary-navigation">
+        Menu
+      </button>
+
       <div class="nav-links" id="primary-navigation">
         <a href="#home">Home</a>
         <a href="#products">Shop</a>
+        <a href="#faq">FAQs</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>
-      <button id="cart-button" class="cart-button" type="button"
-        aria-label="Open shopping cart">Cart (<span id="cart-count">0</span>)</button>
+
+      <button id="cart-button" class="cart-button"
+        type="button" aria-label="Open shopping cart">
+        Cart (<span id="cart-count">0</span>)
+      </button>
+
     </nav>
   </header>
 
   <main id="main-content">
-    <section class="hero container" id="home" aria-labelledby="hero-title">
+
+    <!-- HERO SECTION -->
+    <section class="hero container" id="home"
+      aria-labelledby="hero-title">
+
       <div class="hero-content">
         <p class="eyebrow">WELCOME TO SHOPNEST</p>
-        <h1 id="hero-title">Discover everyday essentials for your lifestyle</h1>
-        <p class="hero-copy">Explore a considered collection of electronics, fashion and useful accessories for everyday living.</p>
-        <a class="primary-button" href="#products">Explore the collection</a>
+
+        <h1 id="hero-title">
+          Discover everyday essentials for your lifestyle
+        </h1>
+
+        <p class="hero-copy">
+          Explore a considered collection of electronics, fashion
+          and useful accessories for everyday living.
+        </p>
+
+        <a class="primary-button" href="#products">
+          Explore the collection
+        </a>
       </div>
-      <div class="hero-art" role="img" aria-label="Wireless headphones arranged in a clean product display">
-        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1000"
-          alt="Wireless over-ear headphones" fetchpriority="high">
+
+      <div class="hero-art" role="img"
+        aria-label="Wireless headphones arranged in a clean product display">
+
+        <img
+          src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=1000"
+          alt="Wireless over-ear headphones"
+          fetchpriority="high">
       </div>
+
     </section>
 
+    <!-- TRUST STRIP -->
     <section class="trust-strip container" aria-label="Shop highlights">
-      <p>Everyday essentials</p><span aria-hidden="true">•</span>
-      <p>Simple shopping experience</p><span aria-hidden="true">•</span>
+      <p>Everyday essentials</p>
+      <span aria-hidden="true">•</span>
+      <p>Simple shopping experience</p>
+      <span aria-hidden="true">•</span>
       <p>Curated product collection</p>
     </section>
 
-    <section class="products-section section container" id="products" aria-labelledby="products-title">
+    <!-- PRODUCTS SECTION -->
+    <section class="products-section section container"
+      id="products" aria-labelledby="products-title">
+
       <div class="section-heading">
         <p class="eyebrow">THE SHOPNEST COLLECTION</p>
+
         <h2 id="products-title">Popular picks</h2>
-        <p>Browse our selection of audio, wearable technology, footwear and everyday carry.</p>
+
+        <p>
+          Browse our selection of audio, wearable technology,
+          footwear and everyday carry.
+        </p>
       </div>
-      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+
+      <div id="product-grid" class="product-grid"
+        aria-live="polite"></div>
+
     </section>
 
-    <section class="about-section section" id="about" aria-labelledby="about-title">
+    <!-- AEO FAQ SECTION -->
+    <section class="faq-section section container"
+      id="faq" aria-labelledby="faq-title">
+
+      <div class="section-heading">
+        <p class="eyebrow">HELP CENTER</p>
+
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+
+        <p>
+          Find answers to common questions about ShopNest
+          and our shopping experience.
+        </p>
+      </div>
+
+      <div class="faq-list">
+
+        <details class="faq-item">
+          <summary>What is ShopNest?</summary>
+
+          <p>
+            ShopNest is a demonstration ecommerce website
+            featuring a collection of electronics, fashion
+            and everyday accessories. Visitors can explore
+            products and experience the shopping cart.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What products are available on ShopNest?</summary>
+
+          <p>
+            ShopNest currently showcases wireless headphones,
+            smart watches, running shoes and backpacks.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How can I add a product to my cart?</summary>
+
+          <p>
+            Browse the product collection and click the
+            Add to Cart button on the product you want.
+            The shopping cart will update automatically.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I remove products from my shopping cart?</summary>
+
+          <p>
+            Yes. Open your shopping cart and use the
+            Remove option next to the product you want
+            to remove.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I make a real purchase on ShopNest?</summary>
+
+          <p>
+            No. ShopNest is currently a demonstration
+            storefront. Checkout is for demonstration
+            purposes and does not process real payments
+            or orders.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Does ShopNest offer customer support?</summary>
+
+          <p>
+            ShopNest is currently a demonstration project
+            and does not yet have a live customer support
+            channel.
+          </p>
+        </details>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section"
+      id="about" aria-labelledby="about-title">
+
       <div class="container about-inner">
+
         <div>
           <p class="eyebrow">A LITTLE ABOUT US</p>
-          <h2 id="about-title">Useful finds, all in one place.</h2>
+
+          <h2 id="about-title">
+            Useful finds, all in one place.
+          </h2>
         </div>
-        <p>ShopNest is a demonstration online store featuring a small collection of electronics, fashion and everyday accessories. Explore the products and try the shopping experience.</p>
+
+        <p>
+          ShopNest is a demonstration online store featuring
+          a small collection of electronics, fashion and
+          everyday accessories. Explore the products and
+          try the shopping experience.
+        </p>
+
       </div>
+
     </section>
 
-    <section class="contact-section section container" id="contact" aria-labelledby="contact-title">
+    <!-- CONTACT SECTION -->
+    <section class="contact-section section container"
+      id="contact" aria-labelledby="contact-title">
+
       <p class="eyebrow">WE'RE HERE TO HELP</p>
+
       <h2 id="contact-title">Questions about ShopNest?</h2>
-      <p>This practice storefront does not yet have a live customer-support channel. Contact details can be added when the store is ready to launch.</p>
+
+      <p>
+        This practice storefront does not yet have a live
+        customer-support channel. Contact details can be
+        added when the store is ready to launch.
+      </p>
+
     </section>
+
   </main>
 
+  <!-- CART BACKDROP -->
   <div class="cart-backdrop" id="cart-backdrop" hidden></div>
-  <aside id="cart-panel" class="cart-panel" aria-label="Shopping cart" aria-hidden="true" inert>
+
+  <!-- SHOPPING CART -->
+  <aside id="cart-panel" class="cart-panel"
+    aria-label="Shopping cart" aria-hidden="true" inert>
+
     <div class="cart-header">
-      <div><p class="eyebrow">YOUR SELECTION</p><h2>Your Cart</h2></div>
-      <button id="close-cart" class="icon-button" type="button" aria-label="Close shopping cart">×</button>
+
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Your Cart</h2>
+      </div>
+
+      <button id="close-cart" class="icon-button"
+        type="button" aria-label="Close shopping cart">
+        ×
+      </button>
+
     </div>
-    <div id="cart-items" class="cart-items" aria-live="polite"></div>
+
+    <div id="cart-items" class="cart-items"
+      aria-live="polite"></div>
+
     <div class="cart-footer">
-      <p class="cart-total">Total: <span>₹<span id="cart-total">0</span></span></p>
-      <button id="checkout-button" class="primary-button checkout-button" type="button">Proceed to Checkout</button>
-      <p class="cart-note">Demo store: checkout does not process real payments.</p>
+
+      <p class="cart-total">
+        Total:
+        <span>₹<span id="cart-total">0</span></span>
+      </p>
+
+      <button id="checkout-button"
+        class="primary-button checkout-button"
+        type="button">
+        Proceed to Checkout
+      </button>
+
+      <p class="cart-note">
+        Demo store: checkout does not process real payments.
+      </p>
+
     </div>
+
   </aside>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
+
     <div class="container footer-inner">
-      <div><a class="logo footer-logo" href="#home">ShopNest<span>.</span></a><p>Everyday essentials, thoughtfully selected.</p></div>
-      <p>© <span id="current-year">2026</span> ShopNest. Demo storefront.</p>
+
+      <div>
+        <a class="logo footer-logo" href="#home">
+          ShopNest<span>.</span>
+        </a>
+
+        <p>Everyday essentials, thoughtfully selected.</p>
+      </div>
+
+      <p>
+        © <span id="current-year">2026</span>
+        ShopNest. Demo storefront.
+      </p>
+
     </div>
+
   </footer>
 
   <script src="script.js" defer></script>
+
 </body>
 </html>
